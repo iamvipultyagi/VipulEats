@@ -15,11 +15,16 @@
 <img width="1526" height="829" alt="image" src="https://github.com/user-attachments/assets/564d0d0b-c4de-4983-b481-8e85a2c96874" />
 
 
-### Prerequisites
-
-Before you begin, ensure you have met the following requirements:
-
-* [Git](https://git-scm.com/downloads "Download Git") must be installed on your operating system.
+## 🏷️ Tags
+- HTML
+- CSS
+- JavaScript
+- Responsive Web Design
+- Frontend Development
+- Restaurant Website
+- Food Ordering UI
+- Food Menu Page
+- Mobile Friendly
 
 ### Run Locally
 
