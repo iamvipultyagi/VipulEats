@@ -12,7 +12,8 @@
 
 ### Demo Screenshots
 
-![VipulEats Desktop Demo](./readme-images/desktop.png "Desktop Demo")
+<img width="1526" height="829" alt="image" src="https://github.com/user-attachments/assets/564d0d0b-c4de-4983-b481-8e85a2c96874" />
+
 
 ### Prerequisites
 
